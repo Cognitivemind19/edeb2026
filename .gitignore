@@ -1,0 +1,41 @@
+# python
+__pycache__/
+*.pyc
+*.pyo
+
+
+# Virtual Environment
+
+venv/
+.env
+
+# Jupyter
+
+.ipynb_checkpoints/
+
+# Logs
+logs/
+
+# VS Code
+.vscode/
+
+# macOS
+
+.DS_Store
+
+# windows
+
+Thumb.db
+
+# Spark
+
+spark_warehouse/
+
+# Databricks
+.databricks/
+
+# Temporary Files
+
+*.tmp
+
+
